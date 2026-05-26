@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+agrovet/
+
+# Archivos de tu proyecto
+*.exe
+*.spec
+crear_exe.bat
+run.bat
+data/backup_automatico/
+data/logs/
+*.db
+*.sqlite
+
+# IDs y configuraciones locales
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos compilados
+dist/
+build/
+*.egg-info/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos sensibles
+.env
+.env.local
+.env.*.local
